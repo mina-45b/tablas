@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap"
+            rel="stylesheet">
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tablas y Enlaces</title>
+        <style>
+            body {
+                font-family: "Science Gothic", sans-serif;
+                font-optical-sizing: auto;
+                font-weight: 300;
+                font-style: normal;
+
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+
+                background: linear-gradient(to right, black, red, green, blue, magenta, black);
+                text-align: justify;
+            }
+
+            .tablaperiodica {
+                border-radius: 10px;
+                background-color: rgba(255, 255, 255, 0.5);
+                width: 80%;
+                margin: 20px auto;
+                padding: 20px;
+
+            }
+
+            td {
+                font-weight: 600;
+                border-collapse: collapse;
+                border: 2px solid white;
+                text-align: center;
+                width: 100px;
+
+            }
+
+            .sinborde {
+                border: none;
+            }
+
+            .tituloscentrado {
+                text-align: center;
+            }
+
+            footer {
+                display: flex;
+                justify-content: center;
+            }
+
+            nav a {
+                display: block;
+            }
+
+            .tablagrupo td {
+                margin: 5px;
+                padding: 0;
+                width: 600px;
+                border: none;
+                font-size: 12px;
+            }
+
+            .conrelleno {
+                background-color: white;
+            }
+
+            .contenedor1 {
+                display: flex;
+                gap: 10px;
+            }
+
+            .columna1 {
+                flex: 3;
+            }
+
+            .columna2 {
+                flex: 1;
+                justify-content: center;
+                align-content: center;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="tablaperiodica">
+            <h1 class="tituloscentrado">LA TABLA PERIODICA </h1>
+
+            <nav id="menu">
+                <a href="#alcalinos">ALCALINOS</a>
+                <a href="#alcalinoTerreos">ALCALINO-TÉRREOS</a>
+                <a href="">LANTÁNIDOS</a>
+                <a href="">ACTÍNIDOS</a>
+                <a href="">METALES DE TRANSICION</a>
+                <a href="">OTROS METALES</a>
+                <a href="">METALOIDES</a>
+                <a href="">OTROS NO METALES</a>
+                <a href="">HALÓGENOS</a>
+                <a href="">GASES NOBLES</a>
+            </nav>
+
+            <article>
+                <h2>La tabla periodica de los elementos</h2>
+                <p>
+                    Es una disposición de los elementos químicos en forma de tabla, ordenados por su número atómico
+                    (número de protones en el átomo),por su configuración de electrones y sus propiedades químicas. Este
+                    ordenamiento muestra tendencias periódicas como elementos con comportamiento similar en la misma
+                    columna.
+                </p>
+                <p>
+                    En palabras de Theodor Benfey, la tabla y la ley periódica «son el corazón de la química,
+                    comparables a la teoría de la evolución en biología (que sucedió al concepto de la scala naturae), y
+                    a los principios de la termodinámica en la física clásica».
+                </p>
+                <p>
+                    La tabla periódica está formada por siete filas y dieciocho columnas. Las filas se denominan
+                    períodos, y las columnas se denominan grupos. Algunas columnas o grupos tienen nombre, así por
+                    ejemplo el grupo 17 es el de los halógenos y el grupo 18 el de los gases nobles. La tabla también se
+                    divide en cuatro bloques con algunas propiedades químicas similares. Debido a que las posiciones
+                    están ordenadas, se puede utilizar la tabla para obtener relaciones entre las propiedades de los
+                    elementos, o pronosticar propiedades de elementos nuevos todavía no descubiertos o sintetizados. La
+                    tabla periódica proporciona un marco útil para analizar el comportamiento químico y es ampliamente
+                    utilizada en química y otras ciencias.
+                </p>
+            </article>
+
+
+            <article>
+                <h2 class="tituloscentrado">Tabla periódica de los elementos</h2>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td class="sinborde"></td>
+                            <td class="sinborde">1</td>
+                            <td class="sinborde">2</td>
+                            <td class="sinborde">3</td>
+                            <td class="sinborde">4</td>
+                            <td class="sinborde">5</td>
+                            <td class="sinborde">6</td>
+                            <td class="sinborde">7</td>
+                            <td class="sinborde">8</td>
+                            <td class="sinborde">9</td>
+                            <td class="sinborde">10</td>
+                            <td class="sinborde">11</td>
+                            <td class="sinborde">12</td>
+                            <td class="sinborde">13</td>
+                            <td class="sinborde">14</td>
+                            <td class="sinborde">15</td>
+                            <td class="sinborde">16</td>
+                            <td class="sinborde">17</td>
+                            <td class="sinborde">18</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde"></td>
+                            <td colspan="2">s</td>
+                            <td colspan="10">d</td>
+                            <td colspan="6">p</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde">1</td>
+                            <td>1<br>
+                                <a href="https://es.wikipedia.org/wiki/Hidr%C3%B3geno" target="_blank">
+                                    <abbr title="Hidrógeno 1,008">H</abbr>
+                                </a>
+                            </td>
+                            <td class="sinborde" colspan="16"></td>
+                            <td>2<br>
+                                <a href="https://es.wikipedia.org/wiki/Helio" target="_blank">
+                                    <abbr title="Helio 4,0026">He</abbr>
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde">2</td>
+                            <td>3<br>
+                                <a href="https://es.wikipedia.org/wiki/Litio" target="_blank">
+                                    <abbr title="Litio 6,94">Li</abbr>
+                                </a>
+                            </td>
+                            <td>4<br>
+                                <a href="https://es.wikipedia.org/wiki/Berilio" target="_blank">
+                                    <abbr title="Berilio 9,0122">Be</abbr>
+                                </a>
+                            </td>
+                            <td class="sinborde" colspan="10"></td>
+                            <td>5<br>
+                                <a href="https://es.wikipedia.org/wiki/Boro" target="_blank">
+                                    <abbr title="Boro 10,81">B</abbr>
+                                </a>
+                            </td>
+                            <td>6<br>C</td>
+                            <td>7<br>N</td>
+                            <td>8<br>O</td>
+                            <td>9<br>F</td>
+                            <td>10<br>Ne</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde">3</td>
+                            <td>11<br>Na</td>
+                            <td>12<br>Mg</td>
+                            <td class="sinborde" colspan="10"></td>
+                            <td>13<br>Al</td>
+                            <td>14<br>Si</td>
+                            <td>15<br>P</td>
+                            <td>16<br>S</td>
+                            <td>17<br>Ci</td>
+                            <td>18<br>Ar</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde">4</td>
+                            <td>19<br>K</td>
+                            <td>20<br>Ca</td>
+                            <td>21<br>Sc</td>
+                            <td>22<br>Ti</td>
+                            <td>23<br>V</td>
+                            <td>24<br>Cr</td>
+                            <td>25<br>Mn</td>
+                            <td>26<br>Fe</td>
+                            <td>27<br>Co</td>
+                            <td>28<br>Ni</td>
+                            <td>29<br>Cu</td>
+                            <td>30<br>Zn</td>
+                            <td>31<br>Ga</td>
+                            <td>32<br>Ge</td>
+                            <td>33<br>As</td>
+                            <td>34<br>Se</td>
+                            <td>35<br>Br</td>
+                            <td>36<br>Kr</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde">5</td>
+                            <td>37<br>Rb</td>
+                            <td>38<br>Sr</td>
+                            <td>39<br>Y</td>
+                            <td>40<br>Zr</td>
+                            <td>41<br>Nb</td>
+                            <td>42<br>Mo</td>
+                            <td>43<br>Tc</td>
+                            <td>44<br>Ru</td>
+                            <td>45<br>Tc</td>
+                            <td>46<br>Pd</td>
+                            <td>47<br>Ag</td>
+                            <td>48<br>Cd</td>
+                            <td>49<br>In</td>
+                            <td>50<br>Sn</td>
+                            <td>51<br>Sb</td>
+                            <td>52<br>Te</td>
+                            <td>53<br>I</td>
+                            <td>54<br>Xe</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde">6</td>
+                            <td>55<br>Cs</td>
+                            <td>56<br>Ba</td>
+                            <td>57<br>*<br>71</td>
+                            <td>72<br>Hf</td>
+                            <td>73<br>Ta</td>
+                            <td>74<br>W</td>
+                            <td>75<br>Re</td>
+                            <td>76<br>Os</td>
+                            <td>77<br>Ir</td>
+                            <td>78<br>Pt</td>
+                            <td>79<br>Au</td>
+                            <td>80<br>Hg</td>
+                            <td>81<br>Ti</td>
+                            <td>82<br>Pb</td>
+                            <td>83<br>Bi</td>
+                            <td>84<br>Po</td>
+                            <td>85<br>At</td>
+                            <td>86<br>Rn</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde">7</td>
+                            <td>87<br>Fr</td>
+                            <td>88<br>Ra</td>
+                            <td>89<br>*<br>103</td>
+                            <td>104<br>Rf</td>
+                            <td>105<br>Db</td>
+                            <td>106<br>Sg</td>
+                            <td>107<br>Bh</td>
+                            <td>108<br>Hs</td>
+                            <td>109<br>Mt</td>
+                            <td>110<br>Ds</td>
+                            <td>111<br>Rg</td>
+                            <td>112<br>Cn</td>
+                            <td>113<br>Nh</td>
+                            <td>114<br>Fl</td>
+                            <td>115<br>Mc</td>
+                            <td>116<br>Lv</td>
+                            <td>117<br>Ts</td>
+                            <td>118<br>Og</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde">8</td>
+                            <td>119<br>Uue</td>
+                            <td class="sinborde" colspan="17"></td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde" colspan="4"></td>
+                            <td colspan="14">f</td>
+                            <td>d</td>
+                        </tr>
+                        <tr>
+                            <td class="sinborde" colspan="4" rowspan="2"></td>
+                            <td>57<br>La</td>
+                            <td>58<br>Ce</td>
+                            <td>59<br>pr</td>
+                            <td>60<br>Nd</td>
+                            <td>61<br>Pm</td>
+                            <td>62<br>Sm</td>
+                            <td>63<br>Eu</td>
+                            <td>64<br>Gd</td>
+                            <td>65<br>Tb</td>
+                            <td>66<br>Dy</td>
+                            <td>67<br>Ho</td>
+                            <td>68<br>Er</td>
+                            <td>69<br>Tm</td>
+                            <td>70<br>Yb</td>
+                            <td>71<br>Lu</td>
+                        </tr>
+                        <tr>
+                            <td>89<br>Ac</td>
+                            <td>90<br>Th</td>
+                            <td>91<br>Pa</td>
+                            <td>92<br>U</td>
+                            <td>93<br>Np</td>
+                            <td>94<br>Pu</td>
+                            <td>95<br>Am</td>
+                            <td>96<br>Cm</td>
+                            <td>97<br>Bk</td>
+                            <td>98<br>Cf</td>
+                            <td>99<br>Es</td>
+                            <td>100<br>Fm</td>
+                            <td>101<br>Md</td>
+                            <td>102<br>No</td>
+                            <td>103<br>Lr</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <article id="alcalinos">
+                <h2><a href="#menu">ALCALINOS</a></h2>
+                <div class="contenedor1">
+                    <div class="columna1">
+                        <P>Los metales alcalinos o simplemente alcalinos (del árabe, alqali) son estos seis elementos
+                            químicos: litio (Li), sodio (Na), potasio (K), rubidio (Rb), cesio (Cs) y francio (Fr).
+                            Estos elementos, junto con el hidrógeno (que es un gas), constituyen el grupo 1 que se
+                            encuentra en el bloque-s de la tabla periódica.</P>
+
+                    </div>
+                    <div class="columna2">
+                        <table class="tablagrupo">
+                            <tbody>
+                                <tr>
+                                    <td class="conrelleno">Li</td>
+                                </tr>
+                                <tr>
+
+                                    <td class="conrelleno">Na</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">K</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">Rb</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">Cs</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">Fr</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <p>Todos los metales alcalinos tienen su electrón más externo en un orbital-s, esta
+                    configuración electrónica compartida da como resultado que tengan propiedades
+                    características muy similares. De hecho, los metales alcalinos proporcionan el mejor ejemplo
+                    de patrones de grupos parecidos en sus propiedades de la tabla periódica, con elementos que
+                    exhiben un comportamiento característico homólogo. Esta familia de elementos es también
+                    conocida con la familia del litio al ser este su primer elemento. </p>
+
+            </article>
+            <article id="alcalinoTerreos">
+                <h2><a href="#menu">ALCALINOS-TERREOS</a></h2>
+                <div class="contenedor1">
+                    <div class="columna1">
+                        <P>Los metales alcalinotérreos son un grupo de elementos que se encuentran situados en el grupo
+                            2 de la tabla periódica y son los siguientes: berilio (Be), magnesio (Mg), calcio (Ca),
+                            estroncio (Sr), bario (Ba) y radio (Ra). Este último no siempre se considera, pues tiene un
+                            tiempo de vida media corto.</P>
+
+                    </div>
+                    <div class="columna2">
+                        <table class="tablagrupo">
+                            <tbody>
+                                <tr>
+                                    <td class="conrelleno">Be</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">Mg</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">Ca</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">Sr</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">Ba</td>
+                                </tr>
+                                <tr>
+                                    <td class="conrelleno">Ra</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <p>El nombre «alcalinotérreos» proviene del nombre que recibían sus óxidos, «tierras», que tienen
+                    propiedades básicas (alcalinas). Poseen una electronegatividad ≤ 1,57 según la escala de Pauling.
+
+                    Los alcalinotérreos son más duros que los metales alcalinos, tienen brillo y son buenos conductores
+                    eléctricos; menos reactivos que los alcalinos, buenos agentes reductores y forman compuestos
+                    iónicos. Todos ellos tienen dos electrones en su capa más externa (electrones de valencia).</p>
+
+            </article>
+            <br><br>
+            <hr>
+            <footer>
+                <a href="mailto:bcmonroy197@gmail.com">
+                    <img src="media/biotech.png" alt="">
+                </a>
+                <a href="media/tabla-periodica2.pdf" download="periodica.pdf">
+                    <img src="media/science.png" alt="">
+                </a>
+            </footer>
+        </div>
+    </body>
+
+</html>

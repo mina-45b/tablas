@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas</title>
+
+    <style>
+        html {
+            /* hacer que el scroll sea mas ligero */
+            scroll-behavior: smooth;
+        }
+        .tabla {
+            width: 50%;
+            margin: auto;
+            text-align: justify;
+        }
+
+        table, caption, tr, td, th {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: cornflowerblue;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .return {
+            border: 1px solid black;
+            border-radius: 5px;
+            padding: 5px;
+            text-decoration: none;
+            color: red;
+            box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            width: 100px;
+            margin: auto;
+        }
+
+        
+    </style>
+</head>
+<body>
+    
+    <div class="tabla">
+
+        <header>
+            <h1>Tablas y Enlaces - Parte 1</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa officiis vero nemo, pariatur earum facilis rem. Cupiditate aperiam neque omnis esse ratione molestiae, veritatis ex corrupti velit repellat nulla vero. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati aperiam beatae culpa reiciendis iusto a, accusamus eius harum totam, consequuntur aliquam aspernatur rerum non rem laboriosam voluptas nulla esse veniam.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Placeat, maxime! Eius ipsa neque et laboriosam accusantium sunt esse recusandae mollitia, harum labore quis ipsum aspernatur, numquam dolore maiores modi amet?</p>
+        </header>
+
+        <nav id="menu">
+            <a href="#tabla1">Internos</a>
+            <a href="https://tabletag.net/" target="_blank">Externos</a>
+            <a href="practicatablas.html" target="_blank">Relativos</a>
+            <a href="mailto:bcmonroy197@gmail.com">Mail</a>
+            <a href="media/teoria.pdf" download="Teoria Html.pdf">Descargar</a>
+        </nav>
+
+        <h1>Las Tablas</h1>
+
+        <table>
+            <tr>
+                <th>Título 1</th>
+                <th>Título 2</th>
+                <th>Título 3</th>
+            </tr>
+            <tr>
+                <td>Fila 1 Columna 1</td>
+                <td>Fila 1 Columna 2</td>
+                <td>Fila 1 Columna 3</td>
+            </tr>
+            <tr>
+                <td>Fila 2 Columna 1</td>
+                <td>Fila 2 Columna 2</td>
+                <td>Fila 2 Columna 3</td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <table>
+            <caption>Tabla 2</caption>
+            <colgroup>
+                <col style="background-color: aqua;">
+                <col style="background-color: pink;">
+                <col style="background-color: violet;">
+            </colgroup>
+            <tr>
+                <th>Título 1</th>
+                <th>Título 2</th>
+                <th>Título 3</th>
+            </tr>
+            <tr>
+                <td>Fila 1 Columna 1</td>
+                <td>Fila 1 Columna 2</td>
+                <td>Fila 1 Columna 3</td>
+            </tr>
+            <tr>
+                <td>Fila 2 Columna 1</td>
+                <td>Fila 2 Columna 2</td>
+                <td>Fila 2 Columna 3</td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <table>
+            <caption>Tabla 3: colsapn - rowspan</caption>
+            <colgroup>
+                <col style="background-color: aqua;">
+                <col style="background-color: pink;">
+                <col style="background-color: violet;">
+            </colgroup>
+        
+            <tr>
+                <td colspan="2">Fila 1 Columna 1 y  Columna 2</td>
+                <td rowspan="2">Fila 1 y Fila 2 Columna 3 </td>
+            </tr>
+            <tr>
+                <td >Fila 2 Columna 1</td>
+                <td>Fila 2 Columna 2</td>
+            </tr>
+            <tr>
+                <td>Fila 3 Columna 1</td>
+                <td>Fila 3 Columna 2</td>
+                <td>Fila 3 Columna 3</td>
+            </tr>
+        </table>
+
+        <br><br>
+        <table>
+            <tbody>
+                <tr>
+                    <th>Generada 1</th>
+                    <th>Generada 2</th>
+                    <th>Generada 3</th>
+                </tr>
+                <tr>
+                    <td>Text 1</td>
+                    <td>Tex 2</td>
+                    <td rowspan="2">Text 3</td>
+                </tr>
+                <tr>
+                    <td>Text 1 2</td>
+                    <td>Text 2 2</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <br><br>
+
+    </div>
+
+    <div class="tabla">
+
+        <header>
+            <h1>Tablas y Enlaces - Parte 1</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa officiis vero nemo, pariatur earum facilis rem. Cupiditate aperiam neque omnis esse ratione molestiae, veritatis ex corrupti velit repellat nulla vero. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati aperiam beatae culpa reiciendis iusto a, accusamus eius harum totam, consequuntur aliquam aspernatur rerum non rem laboriosam voluptas nulla esse veniam.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Placeat, maxime! Eius ipsa neque et laboriosam accusantium sunt esse recusandae mollitia, harum labore quis ipsum aspernatur, numquam dolore maiores modi amet?</p>
+        </header>
+
+        <h1 id="tabla1">Las Tablas 2</h1>
+
+        <table>
+            <tr>
+                <th>Título 1</th>
+                <th>Título 2</th>
+                <th>Título 3</th>
+            </tr>
+            <tr>
+                <td>Fila 1 Columna 1</td>
+                <td>Fila 1 Columna 2</td>
+                <td>Fila 1 Columna 3</td>
+            </tr>
+            <tr>
+                <td>Fila 2 Columna 1</td>
+                <td>Fila 2 Columna 2</td>
+                <td>Fila 2 Columna 3</td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <table>
+            <caption>Tabla 2</caption>
+            <colgroup>
+                <col style="background-color: aqua;">
+                <col style="background-color: pink;">
+                <col style="background-color: violet;">
+            </colgroup>
+            <tr>
+                <th>Título 1</th>
+                <th>Título 2</th>
+                <th>Título 3</th>
+            </tr>
+            <tr>
+                <td>Fila 1 Columna 1</td>
+                <td>Fila 1 Columna 2</td>
+                <td>Fila 1 Columna 3</td>
+            </tr>
+            <tr>
+                <td>Fila 2 Columna 1</td>
+                <td>Fila 2 Columna 2</td>
+                <td>Fila 2 Columna 3</td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <table>
+            <caption>Tabla 3: colsapn - rowspan</caption>
+            <colgroup>
+                <col style="background-color: aqua;">
+                <col style="background-color: pink;">
+                <col style="background-color: violet;">
+            </colgroup>
+        
+            <tr>
+                <td colspan="2">Fila 1 Columna 1 y  Columna 2</td>
+                <td rowspan="2">Fila 1 y Fila 2 Columna 3 </td>
+            </tr>
+            <tr>
+                <td >Fila 2 Columna 1</td>
+                <td>Fila 2 Columna 2</td>
+            </tr>
+            <tr>
+                <td>Fila 3 Columna 1</td>
+                <td>Fila 3 Columna 2</td>
+                <td>Fila 3 Columna 3</td>
+            </tr>
+        </table>
+
+        <br><br>
+        <table>
+            <tbody>
+                <tr>
+                    <th>Generada 1</th>
+                    <th>Generada 2</th>
+                    <th>Generada 3</th>
+                </tr>
+                <tr>
+                    <td>Text 1</td>
+                    <td>Tex 2</td>
+                    <td rowspan="2">Text 3</td>
+                </tr>
+                <tr>
+                    <td>Text 1 2</td>
+                    <td>Text 2 2</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <br>
+        <a class="return" href="#menu">Volver Menú</a>
+
+        <br><br>
+
+    </div>
+</body>
+</html>
